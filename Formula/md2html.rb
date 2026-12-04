@@ -15,23 +15,23 @@ class Md2html < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/githubrobbi/md2html/releases/download/v0.8.8/md2html-macos-arm64.zip"
-      sha256 "1cbc608c85337fabce5744050ba11234c58bf004ab47079b0788ae8a22870f53"
+      url "https://github.com/githubrobbi/md2html/releases/download/v0.8.9/md2html-macos-arm64.zip"
+      sha256 "8bf7a18b346cd4cb23a6a911b321e3c209a9aea41ddacbc706a62eafb8d7039f"
     end
     on_intel do
-      url "https://github.com/githubrobbi/md2html/releases/download/v0.8.8/md2html-macos-x64.zip"
-      sha256 "f16881f7374da64c3848fbe4b11949789e7e53f8d89ce9f9e3df3c44c4c6fbfd"
+      url "https://github.com/githubrobbi/md2html/releases/download/v0.8.9/md2html-macos-x64.zip"
+      sha256 "07cdcb1372f69c32f44f03364df204f100562a16d7ed8527b58540d398697e64"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/githubrobbi/md2html/releases/download/v0.8.8/md2html-linux-arm64.zip"
-      sha256 "5bb6b936cfc58f90d5556b370fc885d3ba88937a547026882ccb82a685a282f5"
+      url "https://github.com/githubrobbi/md2html/releases/download/v0.8.9/md2html-linux-arm64.zip"
+      sha256 "fd640bef6a9f2eacd319b8f211e2ff54b8e6ecf8795c52b51a785be98fe3a3d3"
     end
     on_intel do
-      url "https://github.com/githubrobbi/md2html/releases/download/v0.8.8/md2html-linux-x64.zip"
-      sha256 "72503d250d7faf14eccca9854e86b1f4b75922d0b2f145e8bb33302101d10448"
+      url "https://github.com/githubrobbi/md2html/releases/download/v0.8.9/md2html-linux-x64.zip"
+      sha256 "a64bce652415fb8de571836a418732036e29843691a9bbc467a523fb94e58cfb"
     end
   end
 
